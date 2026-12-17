@@ -11,11 +11,11 @@ window.TRIP = {
     days: 6,
     nights: 5,
     travelers: ["Sunny", "Helen"],
-    updated: "2026-11-02 22:25",
+    updated: "2026-12-17 12:40",
     note: "行程或會微調；出發前請再確認營業時間同路況。",
     flights: {
-      out: { code: "UO646", pnr: "DBY9RQ", from: "HKG T2 13:00", to: "NRT T2 18:05", date: "13/2" },
-      back: { code: "UO647", pnr: "DBY9RQ", from: "NRT T2 19:00", to: "HKG T1 23:25", date: "18/2" },
+      out: { code: "UO646", pnr: "••••", from: "HKG T2 13:00", to: "NRT T2 18:05", date: "13/2" },
+      back: { code: "UO647", pnr: "••••", from: "NRT T2 19:00", to: "HKG T1 23:25", date: "18/2" },
       links: [
         { label: "HK Express 機票訂單", url: "https://docs.google.com/document/d/1pDtToB96FSDZ2yA46uEoksThJBO3VC-d5GN1W3HwmX8/edit?usp=drivesdk", kind: "drive" }
       ]
@@ -24,12 +24,12 @@ window.TRIP = {
       status: "booked",
       vendor: "Nissan 新宿駅西口店",
       model: "Kicks e-POWER 四驅 + 雪胎（スタッドレス）",
-      confirm: "26101305986",
+      confirm: "••••",
       pickup: "14/2 08:00 新宿",
       return: "17/2 19:00 新宿同店",
       etc: "included",
       total: "¥58,795",
-      note: "已訂 BOOKED｜確認 26101305986｜還車 19:00｜ETC 卡已含｜全面支援計劃｜滿油還車。"
+      note: "已訂 BOOKED｜確認 ••••｜還車 19:00｜ETC 卡已含｜全面支援計劃｜滿油還車。"
     },
     lodgingDriveFolder: "https://drive.google.com/drive/folders/1pjdWHhVte7PSHph1FGT8-j9zwGA96lOs",
     links: [
@@ -44,7 +44,7 @@ window.TRIP = {
       name: "Kadoya Hotel",
       area: "西新宿",
       address: "西新宿 1-23-1",
-      confirm: "3925-6530-8839",
+      confirm: "••••",
       status: "booked",
       note: "Double economy｜已預付 ¥27,060",
       links: [
@@ -56,7 +56,7 @@ window.TRIP = {
       night: "14/2",
       name: "Mizno Hotel 湖のホテル",
       area: "河口湖",
-      confirm: "Rakuten 21315092992312",
+      confirm: "Rakuten ••••",
       status: "booked",
       note: "和室・湖景＋富士山景露台｜CI 15:00｜CO 15/2 11:00｜入湯稅 ¥150 現場付",
       links: [
@@ -68,7 +68,7 @@ window.TRIP = {
       name: "Airbnb Cabin G, Weekend House Saiko",
       area: "西湖",
       address: "1210-3 Saiko, Fujikawaguchiko",
-      confirm: "HM5WBB3CJB",
+      confirm: "••••",
       status: "booked-revised",
       note: "CI 15/2 15:00｜CO 16/2 10:00（一晚・已改訂 15→16）｜2 人｜HK$2,067.36｜免費取消至 2027-02-10 15:00 JST｜Hosted by Weekend House Saiko",
       links: [
@@ -80,9 +80,9 @@ window.TRIP = {
       name: "季之湯雪月花（共立リゾート）",
       area: "箱根・強羅",
       address: "1300-34 Gora, Hakone-machi",
-      confirm: "Rakuten 21315099251796",
+      confirm: "Rakuten ••••",
       status: "booked",
-      note: "日式西式禁煙房・附露天風呂 36㎡｜標準早晚餐｜CI 16/2 15:00–18:00｜CO 17/2 11:00｜2 成人｜已付 HK$2,698.51（約 ¥54,230；入浴稅 ¥150 現場）｜免費取消至 2027-02-08 23:59 JST｜電話 0460-86-1333｜要求：高層｜客房 22315097293596",
+      note: "日式西式禁煙房・附露天風呂 36㎡｜標準早晚餐｜CI 16/2 15:00–18:00｜CO 17/2 11:00｜2 成人｜已付 HK$2,698.51（約 ¥54,230；入浴稅 ¥150 現場）｜免費取消至 2027-02-08 23:59 JST｜電話 0460-86-1333｜要求：高層｜客房 ••••",
       links: [
         { label: "訂房確認 PDF", url: "https://drive.google.com/file/d/1UrM6mSLfneXdfXWxYa9dUSAQ8TtIz9eY/view?usp=drivesdk", kind: "drive" },
         { label: "官方網站", url: "https://dormy-hotels.com/resort/hotels/setsugetsuka/", kind: "official" },
@@ -93,7 +93,7 @@ window.TRIP = {
       night: "17/2",
       name: "Kadoya Hotel",
       area: "西新宿",
-      confirm: "Rakuten RYa0nktyza",
+      confirm: "Rakuten ••••",
       status: "booked",
       note: "Double Economy 早割60 素泊｜CI 18:00 起｜CO 18/2｜已付 ¥21,208｜電話 03-3346-2561",
       links: [
@@ -159,12 +159,12 @@ window.TRIP = {
       image: "images/shinjuku-west.jpg",
       tags: ["交通"],
       intro: "四日自駕嘅起點。由新宿上中央道出河口湖，返程東名回新宿同店還車。",
-      tips: "確認號 26101305986｜BOOKED｜14/2 08:00 取 → 17/2 19:00 還｜Kicks 四驅＋雪胎｜ETC 已含｜滿油還車｜總計 ¥58,795。",
+      tips: "確認號 ••••｜BOOKED｜14/2 08:00 取 → 17/2 19:00 還｜Kicks 四驅＋雪胎｜ETC 已含｜滿油還車｜總計 ¥58,795。",
       detail: "日產租車新宿駅西口店係四日自駕嘅起點同終點。取車後經中央道出河口湖，返程東名高速回新宿同店還車。確認號、雪胎同已含 ETC 係今次行程嘅硬條件。",
       history: "新宿站西口長期係都心往甲信越同中部方向嘅交通門戶；周邊租車舖服務週末出遊同商務出行。",
       origin: "選西口店係因為住西新宿、朝早取車快，返程傍晚還車後又可步行返 Kadoya。",
       stories: "冬日中央道八王子附近朝早較順；雪胎同 ETC（已含）唔好漏。滿油還車係合約基本要求。",
-      highlights: ["確認號 26101305986｜BOOKED", "Kicks e-POWER 四驅＋雪胎", "ETC 已含｜還車 19:00｜滿油"],
+      highlights: ["確認號 ••••｜BOOKED", "Kicks e-POWER 四驅＋雪胎", "ETC 已含｜還車 19:00｜滿油"],
       mapsQuery: "日産レンタカー 新宿駅西口",
       links: [
         { label: "官方網站", url: "https://nissan-rentacar.com/shops/3FDY1", kind: "official" },
@@ -509,11 +509,11 @@ window.TRIP = {
       image: "images/saiko.jpg",
       tags: ["住宿"],
       intro: "西湖邊嘅小木屋風住宿。屋主借鍋同卡式爐，適合自己打邊爐——森林同湖嘅夜晚好靜。",
-      tips: "確認 HM5WBB3CJB｜CI 15/2 15:00｜CO 16/2 10:00（已改訂 15→16 一晚）｜HK$2,067.36｜廚房煤氣爐；鍋底墊隔熱墊；開抽油煙機。",
+      tips: "確認 ••••｜CI 15/2 15:00｜CO 16/2 10:00（已改訂 15→16 一晚）｜HK$2,067.36｜廚房煤氣爐；鍋底墊隔熱墊；開抽油煙機。",
       detail: "Weekend House Saiko Cabin G 係西湖邊小木屋風住宿，屋主借鍋同卡式爐，適合自己打邊爐。森林同湖嘅夜晚好靜。",
       history: "西湖沿岸近年多咗獨立小屋同 Airbnb，吸引想自己煮同睇星嘅旅客。",
       origin: "選西湖係為咗同 Day 3 西邊三湖動線吻合，夜晚唔使再長途開車。",
-      stories: "確認 HM5WBB3CJB；已改訂 15→16（CI 15/2 15:00、CO 16/2 10:00 一晚，HK$2,067.36）。廚房用隔熱墊、開抽油煙機。",
+      stories: "確認 ••••；已改訂 15→16（CI 15/2 15:00、CO 16/2 10:00 一晚，HK$2,067.36）。廚房用隔熱墊、開抽油煙機。",
       highlights: ["借鍋＋卡式爐打邊爐", "西湖森林夜靜", "已改訂 15→16｜免費取消至 2/10"],
       mapsQuery: "1210-3 Saiko Fujikawaguchiko",
       links: [
@@ -677,12 +677,12 @@ window.TRIP = {
       image: "images/hakone-fuji.jpg",
       tags: ["住宿", "溫泉", "已訂"],
       intro: "強羅站步行約 1 分嘅共立リゾート溫泉旅館。已訂日式西式房（附露天風呂），標準早晚餐——Day 4  overnight 定點。",
-      tips: "CI 16/2 15:00–18:00｜CO 17/2 11:00｜Rakuten 21315099251796｜電話 0460-86-1333｜要求高層｜入浴稅 ¥150 現場｜免費取消至 2027-02-08 23:59 JST。",
+      tips: "CI 16/2 15:00–18:00｜CO 17/2 11:00｜Rakuten ••••｜電話 0460-86-1333｜要求高層｜入浴稅 ¥150 現場｜免費取消至 2027-02-08 23:59 JST。",
       detail: "季之湯雪月花（共立リゾート／Dormy）喺箱根町強羅 1300-34，強羅站附近。已訂日式西式禁煙客房、附露天風呂、36㎡（最多 3 人）；計劃【標準】附晚餐及早餐。2 成人；訂位人 LEUNGSUNNY SAU SHUN；已付 HK$2,698.51（約 ¥54,230 扣券後）。訂房確認 PDF 見 Drive Stay。",
       history: "「雪月花」取日本風雅自然意象為名；共立リゾート喺箱根經營多間溫泉旅館。強羅隨箱根登山鐵道發展成高原溫泉度假地。",
       origin: "全室附檜露天風呂（客室風呂非溫泉），大湯屋用強羅／大涌谷強羅溫泉。選強羅係為咗近站同方便 Day 5 去御殿場。",
-      stories: "Day 4 ~15:00–18:00 CI → 浸溫泉同方案晚餐。Day 5 目標 ~09:00–09:30 CO（正式 11:00）出發去御殿場 Outlet。Airbnb Cabin G 已改訂 15→16（HM5WBB3CJB）。",
-      highlights: ["已訂・強羅", "露天風呂客房", "標準早晚餐", "Rakuten 21315099251796"],
+      stories: "Day 4 ~15:00–18:00 CI → 浸溫泉同方案晚餐。Day 5 目標 ~09:00–09:30 CO（正式 11:00）出發去御殿場 Outlet。Airbnb Cabin G 已改訂 15→16（••••）。",
+      highlights: ["已訂・強羅", "露天風呂客房", "標準早晚餐", "Rakuten ••••"],
       mapsQuery: "季の湯 雪月花 強羅",
       links: [
         { label: "訂房確認 PDF", url: "https://drive.google.com/file/d/1UrM6mSLfneXdfXWxYa9dUSAQ8TtIz9eY/view?usp=drivesdk", kind: "drive" },
@@ -1019,10 +1019,10 @@ window.TRIP = {
       hero: "images/narita.jpg",
       summary: "下午由香港起飛，傍晚抵成田 → N'EX 主選 ~19:49→新宿 ~21:18 → 先 Kadoya CI → 鴨to葱 新宿西口店晚飯（已鎖定／walk-in；~21:40–22:30）。",
       timeline: [
-        { time: "13:00", text: "HKG T2 起飛 UO646（PNR DBY9RQ）", placeId: null },
+        { time: "13:00", text: "HKG T2 起飛 UO646（PNR ••••）", placeId: null },
         { time: "18:05", text: "抵 NRT T2 → 入境＋行李", placeId: "nrt" },
         { time: "~19:49", text: "N'EX 主選 → 新宿 ~21:18（參考；出發前再核對）", placeId: null },
-        { time: "~21:25–21:35", text: "Kadoya Hotel 先 check-in（確認 3925-6530-8839）", placeId: "kadoya" },
+        { time: "~21:25–21:35", text: "Kadoya Hotel 先 check-in（確認 ••••）", placeId: "kadoya" },
         { time: "~21:40–22:30", text: "晚餐（已鎖定／walk-in）鴨to葱 新宿西口店｜03-5937-5886｜予約不可｜10:00–翌04:00", placeId: "kamotonegi-nishiguchi" }
       ],
       transport: "機場→新宿：N'EX 主選（後備 Limousine／Skyliner）。Kadoya→鴨to葱西新宿步行約 5–10 分（唔使過三丁目）。"
@@ -1035,7 +1035,7 @@ window.TRIP = {
       hero: "images/chureito.jpg",
       summary: "朝早新宿取車出河口湖：FabCafe 早餐 → 新倉山 → 餺飥午餐 → 食パン → 大石公園 → 纜車 → Mizno → 鰻魚飯 → 花火（已確認）。",
       timeline: [
-        { time: "08:00", text: "Nissan 新宿駅西口取車（確認 26101305986）→ 中央道 → 富士吉田西桂スマート IC（ETC）", placeId: "nissan" },
+        { time: "08:00", text: "Nissan 新宿駅西口取車（確認 ••••）→ 中央道 → 富士吉田西桂スマート IC（ETC）", placeId: "nissan" },
         { time: "~09:45", text: "早餐 FabCafe Fuji", placeId: "fabcafe" },
         { time: "~10:45", text: "新倉山淺間公園・五重塔（~400 級）", placeId: "chureito" },
         { time: "12:00", text: "午餐 ほうとう蔵 歩成", placeId: "hoto" },
@@ -1076,12 +1076,12 @@ window.TRIP = {
       hero: "images/hakone-shrine.jpg",
       summary: "Airbnb 提早出發入箱根：神社＋蘆之湖 → 午餐待定 → 大觀山展望台（主線）→ 季之湯雪月花 CI（已訂）。彫刻の森低優先；玻璃之森／強羅公園／大涌谷可選。",
       timeline: [
-        { time: "~09:00", text: "西湖 Airbnb CO（16/2 10:00｜HM5WBB3CJB｜已改訂 15→16）→ 出發箱根", placeId: "airbnb" },
+        { time: "~09:00", text: "西湖 Airbnb CO（16/2 10:00｜••••｜已改訂 15→16）→ 出發箱根", placeId: "airbnb" },
         { time: "~10:30–12:00", text: "箱根神社 + 蘆之湖（1–1.5 小時）", placeId: "hakone-shrine" },
         { time: "~12:00–13:00", text: "午餐：箱根町／元箱根／湯本一帶（待定，唔杜撰）", placeId: null },
         { time: "~13:00–14:30", text: "大觀山展望台（主線｜免費｜靠車；結冰／封路就跳過）", placeId: "daikanzan" },
         { time: "~14:30–15:00", text: "車往強羅（約 20–40 分）", placeId: null },
-        { time: "~15:00–18:00", text: "季之湯雪月花 CI（Rakuten 21315099251796｜強羅）→ 浸溫泉", placeId: "hakone-hotel" },
+        { time: "~15:00–18:00", text: "季之湯雪月花 CI（Rakuten ••••｜強羅）→ 浸溫泉", placeId: "hakone-hotel" },
         { time: "晚", text: "晚餐：雪月花方案內含（標準晚餐）", placeId: "hakone-hotel" },
         { time: "備選", text: "可選：ガラスの森／強羅公園／大涌谷（桃源台段代行巴士 1/12–2/26）；彫刻の森＝低優先", placeId: "glass" }
       ],
@@ -1100,7 +1100,7 @@ window.TRIP = {
         { time: "午", text: "Outlet 內午餐（店多，出發前確認）", placeId: "gotemba" },
         { time: "~15:30", text: "離開 Outlet → とらや工房（~16:00，約 30 分）", placeId: "toraya" },
         { time: "~16:30", text: "入油（滿油）→ 東名高速返東京", placeId: null },
-        { time: "~19:00", text: "Nissan 新宿駅西口還車（26101305986｜ETC 已含）→ Kadoya CI（RYa0nktyza）", placeId: "nissan" },
+        { time: "~19:00", text: "Nissan 新宿駅西口還車（••••｜ETC 已含）→ Kadoya CI（••••）", placeId: "nissan" },
         { time: "~19:30–20:00", text: "晚餐（暫定／未訂）すし寿｜おまかせ寿 ≈¥18,150｜Queens NS B1F", placeId: "sushi-kotobuki" }
       ],
       transport: "箱根→Outlet 短程；御殿場 IC→新宿約 1.5–2 小時（傍晚或塞）。目標 19:00 還車 → Kadoya → 約 19:30–20:00 すし寿。"
@@ -1113,7 +1113,7 @@ window.TRIP = {
       hero: "images/tokyo-chill.jpg",
       summary: "Kadoya CO＋寄存 → GARDEN HOUSE CRAFTS 早餐 → T-SITE → Conran → 步行去中目黒 → ハイジ → 麵屋みかん →（可選 Traveler's Factory）→ 13:30–14:20 返新宿 → 14:20–14:45 拎袋 → N'EX 15:08（~16:31 NRT）→ UO647。PIX／NUMBER SUGAR／MORETHAN／Blue Bottle／SHIGETA 唔再係主線。",
       timeline: [
-        { time: "08:00", text: "Kadoya CO＋寄存行李（西新宿｜RYa0nktyza｜問前台暫存）", placeId: "kadoya" },
+        { time: "08:00", text: "Kadoya CO＋寄存行李（西新宿｜••••｜問前台暫存）", placeId: "kadoya" },
         { time: "08:30–09:20", text: "GARDEN HOUSE CRAFTS 早餐＋咖啡（LOG ROAD 代官山｜walk-in）", placeId: "garden-house-crafts" },
         { time: "09:40–10:45", text: "代官山 T-SITE／蔦屋書店", placeId: "tsite-daikanyama" },
         { time: "11:00–11:35", text: "The Conran Shop 代官山（水休→四 OK）", placeId: "conran-daikanyama" },
@@ -1157,11 +1157,11 @@ window.TRIP = {
       { text: "13/2 晚餐：おでん屋たけし → 已改 鴨to葱 新宿西口店（予約不可／walk-in）", meta: "已改" },
       { text: "Airbnb 屋主要求：登記表 + 護照頁 → 護照已交屋主（Sunny 2026-11-01 確認）", meta: "護照已交" },
       { text: "確認 2027 河口湖冬季花火日期 → 當 confirmed（Sunny 2026-11-01）｜Day 2 ~20:00", meta: "已確認" },
-      { text: "16/2 箱根溫泉酒店 → 已訂季之湯雪月花（Rakuten 21315099251796）", meta: "已訂" },
-      { text: "Airbnb 縮短至 15→16 → 已改訂（HM5WBB3CJB｜CI 15/2 15:00、CO 16/2 10:00）", meta: "已改訂" },
-      { text: "租車 → 已訂 Nissan｜確認 26101305986｜Kicks e-POWER 4WD｜14/2 08:00→17/2 19:00 新宿西口｜¥58,795", meta: "BOOKED" },
-      { text: "租車 ETC 卡 → 已含（確認證任選附加；26101305986）", meta: "已含" },
-      { text: "17/2 晚住宿：已訂 Kadoya Hotel（Rakuten RYa0nktyza）", meta: "已訂" },
+      { text: "16/2 箱根溫泉酒店 → 已訂季之湯雪月花（Rakuten ••••）", meta: "已訂" },
+      { text: "Airbnb 縮短至 15→16 → 已改訂（••••｜CI 15/2 15:00、CO 16/2 10:00）", meta: "已改訂" },
+      { text: "租車 → 已訂 Nissan｜確認 ••••｜Kicks e-POWER 4WD｜14/2 08:00→17/2 19:00 新宿西口｜¥58,795", meta: "BOOKED" },
+      { text: "租車 ETC 卡 → 已含（確認證任選附加；••••）", meta: "已含" },
+      { text: "17/2 晚住宿：已訂 Kadoya Hotel（Rakuten ••••）", meta: "已訂" },
       { text: "KABA 水陸兩用巴士：Day 4 已改去箱根，唔使訂", meta: "唔使訂" }
     ]
   }
